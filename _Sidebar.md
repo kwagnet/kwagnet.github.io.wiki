@@ -10,7 +10,7 @@
      *  [KWCAG 2.0 개발 TF](/kwagnet/kwagnet.github.io/wiki/legacy---tf---kwcag2-tf)
      *  [멀티미디어 TF](/kwagnet/kwagnet.github.io/wiki/legacy---tf---multimedia-tf)
      *  [사이트 리뉴얼 TF](/kwagnet/kwagnet.github.io/wiki/legacy---tf---transform-tf)
-     *  [유용한 대체 텍스트 TF](/kwagnet/kwagnet.github.io/wiki/legacy---tf---useful alt-tf)
+     *  [유용한 대체 텍스트 TF](/kwagnet/kwagnet.github.io/wiki/legacy---tf---useful-alt-tf)
      *  [Universal Web Design TF](/kwagnet/kwagnet.github.io/wiki/legacy---tf---uwd-tf)
   *  [workshop](/kwagnet/kwagnet.github.io/wiki/legacy---workshop---main)
      *  [12th](/kwagnet/kwagnet.github.io/wiki/legacy---workshop---12th)
