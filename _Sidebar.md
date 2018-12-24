@@ -4,7 +4,7 @@
   *  [about](/kwagnet/kwagnet.github.io/wiki/legacy-about)
   *  [archive](/kwagnet/kwagnet.github.io/wiki/legacy---archive)
   *  taskforces
-     *  [Action TF](/kwagnet/kwagnet.github.io/wiki/legacy---tf---action-tf)
+     *  [Action TF](/kwagnet/kwagnet.github.io/wiki/다시-살펴보고-실천하는-웹접근성-TF)
      *  [평가 TF](/kwagnet/kwagnet.github.io/wiki/legacy---tf---eval-tf)
      *  [HTML5 A11Y TF](/kwagnet/kwagnet.github.io/wiki/legacy---tf---html5-a11y-tf)
      *  [KWCAG 2.0 개발 TF](/kwagnet/kwagnet.github.io/wiki/legacy---tf---kwcag2-tf)
