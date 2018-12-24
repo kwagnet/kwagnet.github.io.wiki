@@ -10,7 +10,7 @@
      *  [KWCAG 2.0](/kwagnet/kwagnet.github.io/wiki/legacy---tf---kwcag2-tf)
      *  [multimedia](/kwagnet/kwagnet.github.io/wiki/legacy---tf---multimedia-tf)
      *  [transform](/kwagnet/kwagnet.github.io/wiki/legacy---tf---transform-tf)
-     *  [useful alt ](/kwagnet/kwagnet.github.io/wiki/legacy---tf---useful alt-tf)
+     *  [useful alt](/kwagnet/kwagnet.github.io/wiki/legacy---tf---useful alt-tf)
      *  [Universal Web Design](/kwagnet/kwagnet.github.io/wiki/legacy---tf---uwd-tf)
   *  [workshop](/kwagnet/kwagnet.github.io/wiki/legacy---workshop---main)
      *  [12th](/kwagnet/kwagnet.github.io/wiki/legacy---workshop---12th)
