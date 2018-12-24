@@ -3,8 +3,6 @@
   *  [mainpage](/kwagnet/kwagnet.github.io/wiki/legacy---mainpage)
   *  [about](/kwagnet/kwagnet.github.io/wiki/legacy-about)
   *  [archive](/kwagnet/kwagnet.github.io/wiki/legacy---archive)
-
-
         <li class="Box-row">
           <strong><a class="d-block" href="/kwagnet/kwagnet.github.io/wiki/legacy---tf---about">legacy   tf   about</a></strong>
         </li>
@@ -44,9 +42,3 @@
         <li class="Box-row wiki-more-pages">
           <strong><a class="d-block" href="/kwagnet/kwagnet.github.io/wiki/legacy-about">legacy </a></strong>
         </li>
-        <li class="Box-row wiki-more-pages-link">
-          <button type="button" class="f6 mx-auto btn-link muted-link js-wiki-more-pages-link">
-            Show 1 more pages…
-          </button>
-        </li>
-    </ul>
