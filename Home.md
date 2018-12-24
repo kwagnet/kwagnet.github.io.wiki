@@ -1,1 +1,1 @@
-Welcome to the kwagnet.github.io wiki!
+기존 사이트 내용 보존 및 기타 자료 수집을 위해 우선 사용합니다.
